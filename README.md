@@ -1613,7 +1613,7 @@ const bot = new ElynnTelegraf(process.env.TELEGRAM_BOT_TOKEN)
 bot.command('menu', (ctx) => {
   ctx.reply('Pilih salah satu fitur:', Markup.inlineKeyboard([
     [Markup.button.callback('🤖 AI Chat', 'menu_ai'), Markup.button.callback('⬇️ Downloader', 'menu_dl')],
-    [Markup.button.url('📂 GitHub', 'https://github.com/elynn')]
+    [Markup.button.url('📂 GitHub', 'https://github.com/elynncntip/elynn-baileys')]
   ]))
 })
 

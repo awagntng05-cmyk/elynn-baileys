@@ -34,6 +34,14 @@
   ],
   "author": "Elynn",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elynncntip/elynn-baileys.git"
+  },
+  "homepage": "https://github.com/elynncntip/elynn-baileys#readme",
+  "bugs": {
+    "url": "https://github.com/elynncntip/elynn-baileys/issues"
+  },
   "dependencies": {
     "@adiwajshing/keyed-db": "^0.2.4",
     "@cacheable/node-cache": "^1.4.0",
